@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+numpy
+torch==2.4.0 
+torchvision==0.19.0
+torchaudio
+pydantic
+omegaconf
+python-dotenv
+requests
+PyYAML
+nemo_toolkit[asr]
+uvloop
+httptools
+cuda-python>=12.3

@@ -1,0 +1,43 @@
+# Local scratch / backups
+*.bak
+agent/test.pcm
+agent/test.wav
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+**/.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Models / large artifacts (adjust if you want to track small fixtures)
+*.onnx
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
